@@ -1,1 +1,2 @@
-# Öðrenci Bilgi Sistemi
+# ï¿½ï¿½renci Bilgi Sistemi
+arda projeye katildi
