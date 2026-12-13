@@ -1,0 +1,1 @@
+# Öðrenci Bilgi Sistemi
